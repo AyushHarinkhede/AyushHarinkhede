@@ -1,6 +1,6 @@
-<div align="center"> 
+<!-- <div align="center"> 
   <img src="https://capsule-render.vercel.app/api?type=venom&color=timeGradient&height=250&section=header&text=Hi%20there,%20I'm%20Ayush%20Harinkhede!&fontSize=38&fontColor=a020f0&fontAlign=center&fontAlignY=35&desc=━━━%20Fullstack%20Developer%20%7C%20Open%20Source%20Enthusiast%20━━━&descSize=20&descColor=00ff00&descAlign=center&descAlignY=60&font=Finger%20Paint" alt="Ayush Header" /> 
-</div>  
+</div>  -->
    
   <a href="https://www.gitanimals.org/en-US?utm_medium=image&utm_source=AyushHarinkhede&utm_content=farm">
 <img
@@ -10,11 +10,12 @@
 />
 </a>
 
- 
+ <!-- 
 <div align="center">    
   <a href="https://github.com/AyushHarinkhede">  
     <img src="https://komarev.com/ghpvc/?username=AyushHarinkhede&label=Profile%20Views&color=blueviolet&style=flat-square" alt="Profile Views" /> 
   </a> 
+  -->
   <br/> 
   <a href="https://github.com/AyushHarinkhede">
     <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=9643F7&background=00000000&center=true&vCenter=true&width=435&lines=Eat()+%7B+Sleep()+%7D+Code();Building+Digital+Dreams...;Java+%7C+Python+%7C+React+%7C+C%2B%2B;Welcome+to+my+Creative+Space!;Debugging+Life...;Coffee+%2B+Code+%3D+Magic+%E2%9C%A8;Welcome+to+my+Digital+World" alt="Typing SVG" />
@@ -22,7 +23,7 @@
 </div>  
 
   
- 
+ <!--
 ---
 
 <h3 align="center"> Inside the Mind of a Developer</h3>
